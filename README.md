@@ -22,10 +22,12 @@ DosukaSOL and the PushFPS team developed the original console features, which Se
 ## 30 FPS vs. 90 FPS with Console FrameGen
 
 <p align="center">
-  <img src="docs/media/console-framegen-comparison-hd.avif" width="600" alt="The same drive at 30 FPS on the left and 90 FPS on the right.">
+  <a href="docs/media/console-framegen-30-vs-90.mp4?raw=true"><img src="docs/media/console-framegen-30-vs-90-preview.gif" width="480" alt="A car approaches an underpass. The slow-motion loop shows the 30 FPS console view on the left and 90 FPS PC output on the right."></a>
 </p>
 
-<p align="center"><sub>Both sides use the same 90 FPS capture. The left side shows every third frame at 30 FPS. The right side plays at 90 FPS. This preview is in SDR.</sub></p>
+[Open the full-speed 90 FPS video (6 seconds, 720p MP4)](docs/media/console-framegen-30-vs-90.mp4?raw=true)
+
+The GIF loops a short excerpt at one-third speed. In the full-speed SDR video, the left side shows every third frame of the capture (30 FPS) and the right side shows all 90 frames per second.
 
 ## DLSS 5 Neural Rendering
 
