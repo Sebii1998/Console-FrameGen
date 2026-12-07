@@ -17,7 +17,7 @@ Likely7’s Veyra engine provides the foundation for frame generation. Console F
 
 DosukaSOL and the PushFPS team developed the original console features, which Sebii1998 adapted and extended for Console FrameGen. [Veyra](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS](https://github.com/DosukaSOL/PushFPS)
 
-**[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
+**[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Setup guide](#settings-guide) · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
 
 ## 30 FPS vs. 90 FPS with Console FrameGen
 
@@ -96,7 +96,9 @@ Click the game picture or press **F12** to start playing. Try moving with **WASD
 
 ## Ideas and suggestions
 
-I’m always open to ideas for Console FrameGen. If you have a feature in mind or something you’d like to improve, tell me how you’d use it. I’ll look into your suggestion and do my best to make it happen. [Share your idea on GitHub Issues](https://github.com/Sebii1998/console-framegen/issues)
+I’m always open to ideas for Console FrameGen. If you have a feature in mind or something you’d like to improve, tell me how you’d use it. I’ll look into your suggestion and do my best to make it happen.
+
+I’m happy to add your setup tips to the guide and include community ReShade presets in future releases. If you suggest a preset, please share the original link, the game you tried it with, and whether you used SDR or HDR. [Share your idea on GitHub Issues](https://github.com/Sebii1998/console-framegen/issues)
 
 ## Source and credits
 
