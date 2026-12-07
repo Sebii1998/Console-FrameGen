@@ -39,6 +39,8 @@ Console FrameGen runs on Likely7’s **Veyra** engine, which handles capture, fr
 
 I reworked the interface for console play, with a particular focus on **ReShade**. In Pro mode you can switch between the five included presets or load one of your own while you play. You can apply the preset before frame generation or to the finished picture, and toggle it on and off to see the difference.
 
+I added **controller button remapping for PS5 and Xbox**. In Quick setup, you can remap a controller connected to your PC even when mouse and keyboard controls are turned off.
+
 I also adapted many features from DosukaSOL and the PushFPS team, including **Quick setup** and game profiles. Quick setup has presets for Nintendo Switch, Switch 2, Xbox Series X|S, PS5 and PS5 Pro. Choose **Other console** for another HDMI-compatible system. Your PC generates the extra frames and can go above 120 FPS when your GPU, display and settings support it.
 
 [Veyra by Likely7](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS by DosukaSOL](https://github.com/DosukaSOL/PushFPS)
