@@ -19,13 +19,13 @@ DosukaSOL and the PushFPS team developed the original console features, which Se
 
 **[Windows x64 download and release notes](https://github.com/Sebii1998/Console-FrameGen/releases)** · Choose `Console-FrameGen-Fix13-Win64.zip` under **Assets**.
 
-## 30 FPS console capture vs. 60 FPS on PC
+## 30 FPS vs. 90 FPS with Console FrameGen
 
 <p align="center">
-  <img src="docs/media/console-framegen-comparison-hd.avif" width="600" alt="Console at 30 FPS on the left and PC at 60 FPS on the right, with a vertical divider following the same driving scene.">
+  <img src="docs/media/console-framegen-comparison-hd.avif" width="600" alt="The same drive at 30 FPS on the left and 90 FPS on the right.">
 </p>
 
-<p align="center"><sub>Console FrameGen supports HDR output and optional AI image enhancement with experimental DLSS 5 Neural Rendering. This preview is in SDR.</sub></p>
+<p align="center"><sub>Both sides use the same 90 FPS capture. The left side shows every third frame at 30 FPS. The right side plays at 90 FPS. This preview is in SDR.</sub></p>
 
 ## DLSS 5 Neural Rendering
 
