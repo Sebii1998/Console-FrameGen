@@ -11,7 +11,7 @@
 
 **[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Setup guide](#settings-guide) · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
 
-[Capture card setup](#setup-capture-card) · [PS5 Remote Play](#setup-ps5-remote-play) · [Xbox streaming](#setup-xbox-streaming)
+[Capture card setup](#user-content-setup-capture-card) · [PS5 Remote Play](#user-content-setup-ps5-remote-play) · [Xbox streaming](#user-content-setup-xbox-streaming)
 
 ## 30 FPS vs. 90 FPS with Console FrameGen
 
