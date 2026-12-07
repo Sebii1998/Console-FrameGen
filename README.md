@@ -17,6 +17,8 @@
   <a href="#user-content-setup-capture-card"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/capture-dark.png" /><img src="docs/media/links/capture-light.png" alt="Capture card setup" width="94" align="middle"></picture></a>
   <a href="#user-content-setup-ps5-remote-play"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/ps5-dark.png" /><img src="docs/media/links/ps5-light.png" alt="PS5 Remote Play" width="94" align="middle"></picture></a>
   <a href="#user-content-setup-xbox-streaming"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/xbox-dark.png" /><img src="docs/media/links/xbox-light.png" alt="Xbox streaming" width="94" align="middle"></picture></a>
+  <br>
+  <sub>Built on <a href="https://github.com/Likely7/Veyra-NRVideo">Veyra by Likely7</a></sub>
 </p>
 
 ## 30 FPS vs. 90 FPS with Console FrameGen
