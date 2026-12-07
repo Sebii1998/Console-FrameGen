@@ -5,14 +5,14 @@
   </picture>
 </p>
 
-# Console FrameGen 1.0.0
+# Console FrameGen 1.0.1
 
 **Play 30 FPS games from the console of your choice at 60, 90 or 120 FPS on your Windows PC.**
 
 <p align="center">
-  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/download-dark.png" /><img src="docs/media/links/download.png" alt="Download Console FrameGen 1.0.0 for Windows x64" width="224" align="middle"></picture></a>
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.1/Console-FrameGen-1.0.1-Win64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/download-dark.png" /><img src="docs/media/links/download.png" alt="Download Console FrameGen 1.0.1 for Windows x64" width="224" align="middle"></picture></a>
   <a href="#settings-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/guide-dark.png" /><img src="docs/media/links/guide-light.png" alt="Setup guide" width="142" align="middle"></picture></a>
-  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/release-dark.png" /><img src="docs/media/links/release-light.png" alt="Release notes" width="142" align="middle"></picture></a>
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.1"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/release-dark.png" /><img src="docs/media/links/release-light.png" alt="Release notes" width="142" align="middle"></picture></a>
   <br>
   <a href="#user-content-setup-capture-card"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/capture-dark.png" /><img src="docs/media/links/capture-light.png" alt="Capture card setup" width="94" align="middle"></picture></a>
   <a href="#user-content-setup-ps5-remote-play"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/ps5-dark.png" /><img src="docs/media/links/ps5-light.png" alt="PS5 Remote Play" width="94" align="middle"></picture></a>
@@ -92,6 +92,27 @@ Switch ReShade on or off under **Pro mode → ReShade → Presets**. Choose **In
 
 Both captures use the same HDR10 setup with AI picture enhancement enabled and NVIDIA VFG at 3×. With **Visual Redemption 3** running at the **Input** stage, ReShade reports **1.34 ms of GPU time per processed frame** in this scene. Select either screenshot to open it at full size.
 
+## Phone remote
+
+Change your ReShade preset, adjust the volume or switch frame generation on and off from your phone while the game stays fullscreen on your PC. The remote opens in your phone’s browser and follows the language selected in Console FrameGen.
+
+<details>
+<summary><strong>Connect your phone and see the controls</strong></summary>
+
+1. Connect your phone to your home Wi-Fi. The PC can use Wi-Fi or Ethernet on the same network.
+2. On the PC, select **Phone remote** in the left sidebar and turn on **Control from phone**. You can also open it under **Pro mode → ReShade → Presets**. If several PC connections appear, choose the one for your home network.
+3. Scan the QR code with your phone’s camera, or enter the displayed address in your phone’s browser and type the eight-digit pairing code. Once the phone shows **Connected**, you can close the pairing window and go fullscreen.
+
+| On your phone | What you can change |
+| --- | --- |
+| **ReShade** | Switch effects on or off, choose a bundled or imported preset, and apply it before or after frame generation. You can also see the GPU time and signal when available. |
+| **Picture & Frame Generation** | Toggle AI enhancement and frame generation, select a multiplier supported by the current method, and show or hide the on-screen latency reading. |
+| **Audio** | Adjust the volume or mute the app. |
+
+Turning off **Control from phone** disconnects the phone. The remote starts switched off each time you open Console FrameGen.
+
+</details>
+
 ## Install on Windows
 
 1. Download the Windows x64 ZIP and extract the entire archive. Windows 10 or 11 and an internet connection are required for the initial runtime download.
@@ -139,14 +160,14 @@ I’m happy to add your setup tips to the guide and include community ReShade pr
 
 ## Source and credits
 
-Console FrameGen 1.0.0 uses the Veyra 2.2.4 Windows runtime. This repository hosts the Windows release and its documentation.
+Console FrameGen 1.0.1 uses the Veyra 2.2.4 Windows runtime. This repository hosts the Windows release and its documentation.
 
 Likely7 and the Veyra contributors developed the capture, processing and playback engine. DosukaSOL and the PushFPS contributors added console presets, quick setup and PushFlow integration. [Credits](CREDITS.md) · [License](LICENSE) · [Notices](NOTICE.md) · [Third-party software](THIRD_PARTY_NOTICES.md)
 
 ## Settings guide
 
 <details>
-<summary><strong>Open the setup and settings guide for Console FrameGen 1.0.0</strong></summary>
+<summary><strong>Open the setup and settings guide for Console FrameGen 1.0.1</strong></summary>
 
 **Connect a console or another source**
 
@@ -367,7 +388,7 @@ Open **Quick setup → HUD** or the corresponding rows under **Pro mode → Fram
 
 | Where to look | What to choose |
 | --- | --- |
-| **Pro mode → Display** | **Force SDR preview** tone-maps the picture for SDR viewing. For HDR playback, enable Windows HDR on the output monitor. Choose HDR10 or scRGB float where offered. The HDR frame generation path in 1.0.0 uses HDR10. **Auto-enable system HDR in fullscreen** switches Windows HDR for the session and restores the previous setting on exit. |
+| **Pro mode → Display** | **Force SDR preview** tone-maps the picture for SDR viewing. For HDR playback, enable Windows HDR on the output monitor. Choose HDR10 or scRGB float where offered. The HDR frame generation path uses HDR10. **Auto-enable system HDR in fullscreen** switches Windows HDR for the session and restores the previous setting on exit. |
 | **RTX Video HDR** | This converts an SDR picture to HDR on supported NVIDIA hardware. Adjust peak brightness for the display, mid gray for general brightness, contrast for separation and saturation for color intensity. For a native HDR console signal, start with the HDR capture and display controls. |
 | **HDR brightness curve** | Start with a preset such as **Lift dark scenes**, **Highlight protection** or **Bright room**, or choose a source type and room compensation. Strength controls how much of the curve is applied. Check **Image sample statistics** and **Highlight guidance** against an actual dark or bright scene. |
 | **Basic and advanced controls** | Shadow lift raises the darkest tones and lift range sets how far up the brightness scale it reaches. Mid-gray changes midtone brightness. Highlight start sets where compression begins, roll-off shapes the transition, and peak cap sets the ceiling. Display peak describes the monitor in nits. |

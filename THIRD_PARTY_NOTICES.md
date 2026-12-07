@@ -1,5 +1,9 @@
 # Third-party dependencies
 
+## Phone pairing QR codes
+
+Console FrameGen uses Project Nayuki's C++ QR Code generator to draw the pairing code on the PC. The Windows ZIP includes its source and MIT license. [QR Code generator library](https://www.nayuki.io/page/qr-code-generator-library) · [MIT license](licenses/Phone-Remote-QR-MIT.txt)
+
 ## Optional RIFE frame generation
 
 The DirectML frame generator and its three compute shaders come from Veyra 2.2.4
