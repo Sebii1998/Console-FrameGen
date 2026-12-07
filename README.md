@@ -17,7 +17,7 @@ Likely7’s Veyra engine provides the foundation for frame generation. Console F
 
 DosukaSOL and the PushFPS team developed the original console features, which Sebii1998 adapted and extended for Console FrameGen. [Veyra](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS](https://github.com/DosukaSOL/PushFPS)
 
-**[Windows x64 download and release notes](https://github.com/Sebii1998/Console-FrameGen/releases)** · Choose `Console-FrameGen-Fix14-Win64.zip` under **Assets**.
+**[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
 
 ## 30 FPS vs. 90 FPS with Console FrameGen
 
