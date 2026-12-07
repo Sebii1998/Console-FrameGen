@@ -35,11 +35,13 @@ The GIF loops a short excerpt at one-third speed. In the full-speed SDR video, t
 
 ## Why Console FrameGen?
 
-Likely7’s Veyra engine provides the foundation for frame generation. Console FrameGen builds on that work with a straightforward interface for console players. Start with a preset for quick setup, then open Pro mode to set your target frame rate, choose how intermediate frames are generated, and fine-tune image quality for your game and hardware.
+Console FrameGen runs on Likely7’s **Veyra** engine, which handles capture, frame generation and playback. I’ll keep Console FrameGen up to date with each new Veyra release.
 
-In **Quick setup**, choose Nintendo Switch, Nintendo Switch 2, Xbox Series X|S, PlayStation 5 or PS5 Pro. Select **Other console** for another HDMI-compatible system. Your PC generates the extra frames and can go above 120 FPS when your GPU, display and settings support it.
+I reworked the interface for console play, with a particular focus on **ReShade**. In Pro mode you can switch between the five included presets or load one of your own while you play. You can apply the preset before frame generation or to the finished picture, and toggle it on and off to see the difference.
 
-DosukaSOL and the PushFPS team developed the original console features, which Sebii1998 adapted and extended for Console FrameGen. [Veyra](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS](https://github.com/DosukaSOL/PushFPS)
+I also adapted many features from DosukaSOL and the PushFPS team, including **Quick setup** and game profiles. Quick setup has presets for Nintendo Switch, Switch 2, Xbox Series X|S, PS5 and PS5 Pro. Choose **Other console** for another HDMI-compatible system. Your PC generates the extra frames and can go above 120 FPS when your GPU, display and settings support it.
+
+[Veyra by Likely7](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS by DosukaSOL](https://github.com/DosukaSOL/PushFPS)
 
 ## DLSS 5 Neural Rendering
 
