@@ -109,6 +109,10 @@ Change your ReShade preset, adjust the volume or switch frame generation on and 
 | **Picture & Frame Generation** | Toggle AI enhancement and frame generation, select a multiplier supported by the current method, and show or hide the on-screen latency reading. |
 | **Audio** | Adjust the volume or mute the app. |
 
+<p align="center">
+  <a href="docs/media/phone-remote.jpg"><img src="docs/media/phone-remote.jpg" width="260" alt="Connected phone remote showing ReShade with the CFG Original preset, 3× frame generation and audio controls." /></a>
+</p>
+
 Turning off **Control from phone** disconnects the phone. The remote starts switched off each time you open Console FrameGen.
 
 </details>
