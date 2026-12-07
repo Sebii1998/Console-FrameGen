@@ -9,9 +9,15 @@
 
 **Play 30 FPS games from the console of your choice at 60, 90 or 120 FPS on your Windows PC.**
 
-**[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Setup guide](#settings-guide) · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
-
-[Capture card setup](#user-content-setup-capture-card) · [PS5 Remote Play](#user-content-setup-ps5-remote-play) · [Xbox streaming](#user-content-setup-xbox-streaming)
+<p align="center">
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip"><img src="docs/media/links/download.png" alt="Download Console FrameGen 1.0.0 for Windows x64" width="316" align="middle"></a>
+  <a href="#settings-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/guide-dark.png" /><img src="docs/media/links/guide-light.png" alt="Setup guide" width="142" align="middle"></picture></a>
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/release-dark.png" /><img src="docs/media/links/release-light.png" alt="Release notes" width="142" align="middle"></picture></a>
+  <br>
+  <a href="#user-content-setup-capture-card"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/capture-dark.png" /><img src="docs/media/links/capture-light.png" alt="Capture card setup" width="94" align="middle"></picture></a>
+  <a href="#user-content-setup-ps5-remote-play"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/ps5-dark.png" /><img src="docs/media/links/ps5-light.png" alt="PS5 Remote Play" width="94" align="middle"></picture></a>
+  <a href="#user-content-setup-xbox-streaming"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/xbox-dark.png" /><img src="docs/media/links/xbox-light.png" alt="Xbox streaming" width="94" align="middle"></picture></a>
+</p>
 
 ## 30 FPS vs. 90 FPS with Console FrameGen
 
@@ -19,7 +25,9 @@
   <a href="docs/media/console-framegen-30-vs-90.mp4?raw=true"><img src="docs/media/console-framegen-30-vs-90-preview.gif" width="480" alt="A car approaches an underpass. The slow-motion loop shows the 30 FPS console view on the left and 90 FPS PC output on the right."></a>
 </p>
 
-[Open the full-speed 90 FPS video (6 seconds, 720p MP4)](docs/media/console-framegen-30-vs-90.mp4?raw=true)
+<p align="center">
+  <a href="docs/media/console-framegen-30-vs-90.mp4?raw=true"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/video-dark.png" /><img src="docs/media/links/video-light.png" alt="Open the full-speed 90 FPS video (6 seconds, 720p MP4)" width="282" align="middle"></picture></a>
+</p>
 
 The GIF loops a short excerpt at one-third speed. In the full-speed SDR video, the left side shows every third frame of the capture (30 FPS) and the right side shows all 90 frames per second.
 
