@@ -9,14 +9,6 @@
 
 **Play 30 FPS games from the console of your choice at 60, 90 or 120 FPS on your Windows PC.**
 
-In **Quick setup**, choose Nintendo Switch, Nintendo Switch 2, Xbox Series X|S, PlayStation 5 or PS5 Pro. Select **Other console** for another HDMI-compatible system. Your PC generates the extra frames and can go above 120 FPS when your GPU, display and settings support it.
-
-## Why Console FrameGen?
-
-Likely7’s Veyra engine provides the foundation for frame generation. Console FrameGen builds on that work with a straightforward interface for console players. Start with a preset for quick setup, then open Pro mode to set your target frame rate, choose how intermediate frames are generated, and fine-tune image quality for your game and hardware.
-
-DosukaSOL and the PushFPS team developed the original console features, which Sebii1998 adapted and extended for Console FrameGen. [Veyra](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS](https://github.com/DosukaSOL/PushFPS)
-
 **[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Setup guide](#settings-guide) · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
 
 ## 30 FPS vs. 90 FPS with Console FrameGen
@@ -29,13 +21,21 @@ DosukaSOL and the PushFPS team developed the original console features, which Se
 
 The GIF loops a short excerpt at one-third speed. In the full-speed SDR video, the left side shows every third frame of the capture (30 FPS) and the right side shows all 90 frames per second.
 
+## Why Console FrameGen?
+
+Likely7’s Veyra engine provides the foundation for frame generation. Console FrameGen builds on that work with a straightforward interface for console players. Start with a preset for quick setup, then open Pro mode to set your target frame rate, choose how intermediate frames are generated, and fine-tune image quality for your game and hardware.
+
+In **Quick setup**, choose Nintendo Switch, Nintendo Switch 2, Xbox Series X|S, PlayStation 5 or PS5 Pro. Select **Other console** for another HDMI-compatible system. Your PC generates the extra frames and can go above 120 FPS when your GPU, display and settings support it.
+
+DosukaSOL and the PushFPS team developed the original console features, which Sebii1998 adapted and extended for Console FrameGen. [Veyra](https://github.com/Likely7/Veyra-NRVideo) · [PushFPS](https://github.com/DosukaSOL/PushFPS)
+
 ## DLSS 5 Neural Rendering
 
 Console FrameGen’s experimental neural rendering uses a supported NVIDIA RTX GPU to adjust lighting and fine detail in the video from your console. In **Quick setup**, turn on **AI picture enhancement** and select **Compare with the original**. Try the **Subtle**, **Balanced** and **Strong** settings to see which look you prefer.
 
 | DLSS 5 off | DLSS 5 on |
 | :---: | :---: |
-| [![GTA VI with DLSS 5 off. A character stands in the shade beside a sunlit walkway.](docs/media/gta-vi-dlss-5-off.png)](docs/media/gta-vi-dlss-5-off.png?raw=true) | [![GTA VI with DLSS 5 on. The same character and walkway with neural rendering enabled.](docs/media/gta-vi-dlss-5-on.png)](docs/media/gta-vi-dlss-5-on.png?raw=true) |
+| <a href="docs/media/gta-vi-dlss-5-off.png?raw=true"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/gta-vi-dlss-5-off-mobile.webp" /><img src="docs/media/gta-vi-dlss-5-off.png" alt="GTA VI with DLSS 5 off. A character stands in the shade beside a sunlit walkway."></picture></a> | <a href="docs/media/gta-vi-dlss-5-on.png?raw=true"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/gta-vi-dlss-5-on-mobile.webp" /><img src="docs/media/gta-vi-dlss-5-on.png" alt="GTA VI with DLSS 5 on. The same character and walkway with neural rendering enabled."></picture></a> |
 
 These screenshots were captured a few seconds apart in *Grand Theft Auto VI* (Rockstar Games) using Console FrameGen. Compare the light on the character’s face and the texture of the concrete. Select either image to open the full 2048 × 1152 capture.
 
@@ -51,7 +51,7 @@ Switch ReShade on or off under **Pro mode → ReShade → Presets**. Choose **In
 
 | ReShade off | Visual Redemption 3 on |
 | --- | --- |
-| [![ReShade off. The sunset reflects on the road in front of the palm trees.](docs/media/reshade-off.png)](docs/media/reshade-off.png) | [![Visual Redemption 3 on. The sunset reflections look warmer and the shadows deepen.](docs/media/reshade-visual-redemption-3-on.png)](docs/media/reshade-visual-redemption-3-on.png) |
+| <a href="docs/media/reshade-off.png"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/reshade-off-mobile.webp" /><img src="docs/media/reshade-off.png" alt="ReShade off. The sunset reflects on the road in front of the palm trees."></picture></a> | <a href="docs/media/reshade-visual-redemption-3-on.png"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/reshade-visual-redemption-3-on-mobile.webp" /><img src="docs/media/reshade-visual-redemption-3-on.png" alt="Visual Redemption 3 on. The sunset reflections look warmer and the shadows deepen."></picture></a> |
 
 Both captures use the same HDR10 setup with AI picture enhancement enabled and NVIDIA VFG at 3×. With **Visual Redemption 3** running at the **Input** stage, ReShade reports **1.34 ms of GPU time per processed frame** in this scene. Select either screenshot to open it at full size.
 
