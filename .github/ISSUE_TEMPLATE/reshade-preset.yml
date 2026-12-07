@@ -1,0 +1,34 @@
+name: Share a ReShade preset
+description: Suggest a preset you tried with Console FrameGen.
+title: "[ReShade] "
+body:
+  - type: input
+    id: preset
+    attributes:
+      label: Original preset link
+      description: Link to the preset on its author’s page or in its original repository.
+      placeholder: https://…
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game tested
+      placeholder: Grand Theft Auto VI
+    validations:
+      required: true
+  - type: dropdown
+    id: display-mode
+    attributes:
+      label: Which display mode did you test?
+      options:
+        - SDR
+        - HDR
+        - Both SDR and HDR
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Before and after screenshots (optional)
+      description: Attach images or paste links. If possible, use the same scene and label each image ReShade off or on.

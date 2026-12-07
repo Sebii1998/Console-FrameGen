@@ -11,6 +11,8 @@
 
 **[Download Console FrameGen 1.0.0 for Windows x64](https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip)** · [Setup guide](#settings-guide) · [Release notes](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0)
 
+[Capture card setup](#setup-capture-card) · [PS5 Remote Play](#setup-ps5-remote-play) · [Xbox streaming](#setup-xbox-streaming)
+
 ## 30 FPS vs. 90 FPS with Console FrameGen
 
 <p align="center">
@@ -35,7 +37,7 @@ Console FrameGen’s experimental neural rendering uses a supported NVIDIA RTX G
 
 | DLSS 5 off | DLSS 5 on |
 | :---: | :---: |
-| <a href="docs/media/gta-vi-dlss-5-off.png?raw=true"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/gta-vi-dlss-5-off-mobile.webp" /><img src="docs/media/gta-vi-dlss-5-off.png" alt="GTA VI with DLSS 5 off. A character stands in the shade beside a sunlit walkway."></picture></a> | <a href="docs/media/gta-vi-dlss-5-on.png?raw=true"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/gta-vi-dlss-5-on-mobile.webp" /><img src="docs/media/gta-vi-dlss-5-on.png" alt="GTA VI with DLSS 5 on. The same character and walkway with neural rendering enabled."></picture></a> |
+| [![GTA VI with DLSS 5 off. A character stands in the shade beside a sunlit walkway.](docs/media/gta-vi-dlss-5-off.png)](docs/media/gta-vi-dlss-5-off.png?raw=true) | [![GTA VI with DLSS 5 on. The same character and walkway with neural rendering enabled.](docs/media/gta-vi-dlss-5-on.png)](docs/media/gta-vi-dlss-5-on.png?raw=true) |
 
 These screenshots were captured a few seconds apart in *Grand Theft Auto VI* (Rockstar Games) using Console FrameGen. Compare the light on the character’s face and the texture of the concrete. Select either image to open the full 2048 × 1152 capture.
 
@@ -51,7 +53,7 @@ Switch ReShade on or off under **Pro mode → ReShade → Presets**. Choose **In
 
 | ReShade off | Visual Redemption 3 on |
 | --- | --- |
-| <a href="docs/media/reshade-off.png"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/reshade-off-mobile.webp" /><img src="docs/media/reshade-off.png" alt="ReShade off. The sunset reflects on the road in front of the palm trees."></picture></a> | <a href="docs/media/reshade-visual-redemption-3-on.png"><picture><source media="(pointer: coarse) and (max-width: 767px), (pointer: coarse) and (orientation: landscape) and (max-width: 960px) and (max-height: 540px)" srcset="docs/media/reshade-visual-redemption-3-on-mobile.webp" /><img src="docs/media/reshade-visual-redemption-3-on.png" alt="Visual Redemption 3 on. The sunset reflections look warmer and the shadows deepen."></picture></a> |
+| [![ReShade off. The sunset reflects on the road in front of the palm trees.](docs/media/reshade-off.png)](docs/media/reshade-off.png) | [![Visual Redemption 3 on. The sunset reflections look warmer and the shadows deepen.](docs/media/reshade-visual-redemption-3-on.png)](docs/media/reshade-visual-redemption-3-on.png) |
 
 Both captures use the same HDR10 setup with AI picture enhancement enabled and NVIDIA VFG at 3×. With **Visual Redemption 3** running at the **Input** stage, ReShade reports **1.34 ms of GPU time per processed frame** in this scene. Select either screenshot to open it at full size.
 
@@ -98,7 +100,7 @@ Click the game picture or press **F12** to start playing. Try moving with **WASD
 
 I’m always open to ideas for Console FrameGen. If you have a feature in mind or something you’d like to improve, tell me how you’d use it. I’ll look into your suggestion and do my best to make it happen.
 
-I’m happy to add your setup tips to the guide and include community ReShade presets in future releases. If you suggest a preset, please share the original link, the game you tried it with, and whether you used SDR or HDR. [Share your idea on GitHub Issues](https://github.com/Sebii1998/console-framegen/issues)
+I’m happy to add your setup tips to the guide and include community ReShade presets in future releases. If you suggest a preset, please share the original link, the game you tried it with, and whether you used SDR or HDR. [Share your idea on GitHub Issues](https://github.com/Sebii1998/console-framegen/issues) · [Share a ReShade preset](https://github.com/Sebii1998/Console-FrameGen/issues/new?template=reshade-preset.yml)
 
 ## Source and credits
 
@@ -131,6 +133,8 @@ The console selector under **Quick setup → Console and game** chooses the sett
 
 <details>
 <summary>Connect an HDMI capture card from scratch</summary>
+
+<a name="setup-capture-card"></a>
 
 1. Connect the console’s **HDMI OUT** to the card’s **HDMI IN**. For Switch or Switch 2, use the dock. Connect a USB card to the Windows PC using the port and cable required by the card. An internal PCIe card connects through its installed driver. The card’s optional **HDMI OUT** can feed a TV.
 2. Start the game. For PS5 or PS5 Pro gameplay capture, turn off **Settings → System → HDMI → Enable HDCP** on the console. On Xbox, the output refresh rate is under **Settings → General → TV & display options**. For a first picture, 1080p at 60 Hz is a useful common mode when both devices offer it.
@@ -165,6 +169,8 @@ The console selector under **Quick setup → Console and game** chooses the sett
 <details>
 <summary>PlayStation Remote Play, with or without HDMI</summary>
 
+<a name="setup-ps5-remote-play"></a>
+
 **Pair a PS5 or PS5 Pro at home**
 
 1. Put the PC and console on the same network. On the PS5, enable **Settings → System → Remote Play → Enable Remote Play**. Open **Pair Device** to display the eight-digit code.
@@ -182,6 +188,8 @@ The console selector under **Quick setup → Console and game** chooses the sett
 
 <details>
 <summary>Xbox streaming and HDMI with a PC controller</summary>
+
+<a name="setup-xbox-streaming"></a>
 
 1. On the Xbox, enable **Settings → Devices & connections → Remote features**. Sign in to the Xbox account that owns or uses the console.
 2. On the PC, open **Home → Xbox streaming → Sign in**. Enter the code shown in the app on Microsoft’s sign-in page using the same account. Choose **Refresh** under **Hosts**, select your Xbox and click **Start streaming**.
