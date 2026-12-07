@@ -33,12 +33,11 @@ The GIF loops a short excerpt at one-third speed. In the full-speed SDR video, t
 
 Console FrameGen’s experimental neural rendering uses a supported NVIDIA RTX GPU to adjust lighting and fine detail in the video from your console. In **Quick setup**, turn on **AI picture enhancement** and select **Compare with the original**. Try the **Subtle**, **Balanced** and **Strong** settings to see which look you prefer.
 
-<p align="center">
-  <a href="https://dlss5studio.com/en/f/grand-theft-auto-v-8ed66e14"><img src="https://frames.dlss5studio.com/ec9d735a8b12-0/before-1920.webp" width="48%" alt="DLSS 5 off. The original GTA V frame with Trevor, Michael and Franklin."> <img src="https://frames.dlss5studio.com/ec9d735a8b12-0/after-1920.webp" width="48%" alt="DLSS 5 on. The same GTA V frame with the Cinematic setting."></a><br>
-  <sub><b>Left · DLSS 5 off</b> &nbsp; | &nbsp; <b>Right · DLSS 5 on (Cinematic)</b></sub>
-</p>
+| DLSS 5 off | DLSS 5 on |
+| :---: | :---: |
+| [![GTA VI with DLSS 5 off. A character stands in the shade beside a sunlit walkway.](docs/media/gta-vi-dlss-5-off.png)](docs/media/gta-vi-dlss-5-off.png?raw=true) | [![GTA VI with DLSS 5 on. The same character and walkway with neural rendering enabled.](docs/media/gta-vi-dlss-5-on.png)](docs/media/gta-vi-dlss-5-on.png?raw=true) |
 
-This external comparison shows the same frame from *Grand Theft Auto V* (Rockstar Games), processed by DLSS5 Studio. [Drag the divider to compare at full size](https://dlss5studio.com/en/f/grand-theft-auto-v-8ed66e14)
+These screenshots were captured a few seconds apart in *Grand Theft Auto VI* (Rockstar Games) using Console FrameGen. Compare the light on the character’s face and the texture of the concrete. Select either image to open the full 2048 × 1152 capture.
 
 ## Inside Pro mode
 
