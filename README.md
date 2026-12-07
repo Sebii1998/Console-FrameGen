@@ -126,6 +126,25 @@ Likely7 and the Veyra contributors developed the capture, processing and playbac
 
 ## Settings guide
 
+<a name="sebis-ps5-1440p-hdr-setup"></a>
+
+<details>
+<summary><strong>Sebi’s personal setup · PS5, Elgato 4K X and RTX 4090 Laptop · 1440p / 360 Hz</strong></summary>
+
+I use this fullscreen profile for PS5 games in their 30 FPS mode. The Elgato captures a 60 Hz HDR signal, Console FrameGen targets 90 FPS, and my laptop drives an external 360 Hz G-SYNC monitor. **I use the Console FrameGen 1.0.0 defaults for all other settings.**
+
+1. **Connect the PS5 and monitor.** Connect the PS5’s **HDMI OUT** to the Elgato’s **HDMI IN**, the Elgato to the laptop by USB, and the gaming monitor to the laptop. Set the monitor to **2560 × 1440 at 360 Hz** in Windows. On the PS5, use **1440p** with HDR enabled for an HDR game. For gameplay capture, turn off **Settings → System → HDMI → Enable HDCP**.
+2. **Select the Elgato.** In Console FrameGen, open **Home → Capture card → Connect**. Under **Video input device**, select **Elgato 4K X**. In the **Elgato 4K X · HDR10** row, click **1440p60**. The capture format should read **2560 × 1440, 60 FPS, P010, progressive**.
+3. **Choose the HDR input and buffer.** Under **Input color (SDR / HDR)**, select **HDR · PQ**, the second option, immediately after **Auto**. Set **Device buffers → Minimum**, then click **Connect and start**.
+4. **Set the game and target rates.** In **Quick setup → Console and game**, choose **PlayStation 5** and set **Game frame rate → 30**. Under **Frame Gen**, set **Target frame rate → 90 FPS**.
+5. **Choose VFG and motion settings.** Open **Pro mode → Frame Gen**. Enable frame generation, select **NVIDIA VFG**, set **Multiplier → 3×** and choose **VFG quality → High+Medium**. Under **Optical flow · motion estimation**, set **Optical flow algorithm → NVIDIA NVOF** and **Motion estimation quality → Quality**. Turn on **Remove duplicate frames** and select **Automatic removal**. Enable **Crosshair Hold**.
+6. **Set the picture and ReShade preset.** Under **Picture**, turn on **AI picture enhancement** and set **Enhancement size → Full size**. Switch **ReShade** on, open **Presets**, and choose **CFG Presets - Original**.
+7. **Show latency while playing.** Under **Latency and sound**, turn on both **NVIDIA Low Latency** and **Show latency on screen**. The overlay shows the PC’s processing delay from capture arrival to display handoff.
+8. **Set up fullscreen G-SYNC.** In **Pro mode → Display**, set **Display sync → Auto** and turn **Variable refresh** on. Under **NVIDIA G-SYNC setup**, select **Fullscreen only** and click **Apply**.
+9. **Open in Pro mode every time.** Under **Settings → Startup & window**, set **Page shown at startup → Pro mode**. In **Quick setup**, also enable **Open Pro mode when a capture card connects**. Press **F11** on the game picture to play fullscreen.
+
+</details>
+
 <details>
 <summary><strong>Open the setup and settings guide for Console FrameGen 1.0.0</strong></summary>
 
