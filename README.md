@@ -10,7 +10,7 @@
 **Play 30 FPS games from the console of your choice at 60, 90 or 120 FPS on your Windows PC.**
 
 <p align="center">
-  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.1.0/Console-FrameGen-1.1.0-Win64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/download-dark.png" /><img src="docs/media/links/download.png" alt="Download Console FrameGen 1.1.0 for Windows x64" width="224" align="middle"></picture></a>
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.1.0/Console-FrameGen-1.1.0-Win64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/download-dark.svg" /><img src="docs/media/links/download.svg" alt="Download Console FrameGen 1.1.0 for Windows x64" width="224" align="middle"></picture></a>
   <a href="#settings-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/guide-dark.png" /><img src="docs/media/links/guide-light.png" alt="Setup guide" width="142" align="middle"></picture></a>
   <a href="https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.1.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/release-dark.png" /><img src="docs/media/links/release-light.png" alt="Release notes" width="142" align="middle"></picture></a>
   <br>
