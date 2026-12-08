@@ -26,7 +26,7 @@
 > [!IMPORTANT]
 > **Version 1.0.0 is the recommended Windows download.** For phone control, use [version 1.0.1](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.1).
 >
-> I tested a Veyra 2.2.5 integration. On my RTX 4090 Laptop GPU, performance was less consistent and playback stuttered more than with Veyra 2.2.4.
+> As of December 8, 2026, Veyra **2.2.4** is my pick after testing several versions. It runs very smoothly on my RTX 4090 Laptop GPU, especially with **Prefer maximum performance** enabled for Console FrameGen in the NVIDIA driver. The 2.2.5 integration stuttered more on the same laptop. On AMD, check the performance options available for CFG in your [Adrenalin application profile](https://www.amd.com/en/resources/support-articles/faqs/DH3-012.html).
 
 <a name="sebis-ps5-1440p-hdr-setup"></a>
 
