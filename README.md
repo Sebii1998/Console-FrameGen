@@ -25,6 +25,8 @@
 
 > [!IMPORTANT]
 > **Version 1.0.0 is the recommended Windows download.** For phone control, use [version 1.0.1](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.1).
+>
+> I tested a Veyra 2.2.5 integration. On my RTX 4090 Laptop GPU, performance was less consistent and playback stuttered more than with Veyra 2.2.4.
 
 <a name="sebis-ps5-1440p-hdr-setup"></a>
 
