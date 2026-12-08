@@ -23,6 +23,15 @@
   <sub>Built on <a href="https://github.com/Likely7/Veyra-NRVideo">Veyra by Likely7</a></sub>
 </p>
 
+> [!IMPORTANT]
+> **GPU stutter after upgrading to Console FrameGen 1.1.0**
+>
+> **NVIDIA.** Likely7, the developer of Veyra, reports that the driver can lower GPU clocks after a folder change or when using lighter presets. If GPU frame times increase, open **NVIDIA Control Panel → Manage 3D settings → Program Settings**, add your installed `ConsoleFramegen.exe`, set **Power management mode → Prefer maximum performance**, and click **Apply**. [Full instructions](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.1.0)
+>
+> **AMD Radeon.** If playback stutters or falls short of your target FPS, check the CFG profile in **AMD Software: Adrenalin Edition → Gaming → Games**. Use **⋮ → Add A Game** to select `ConsoleFramegen.exe`. If **Radeon Chill** is enabled for CFG, try switching it off, as it can limit the frame rate. [AMD application profile guide](https://www.amd.com/en/resources/support-articles/faqs/DH3-012.html)
+>
+> Restart CFG and compare the same scene and preset before and after changing the driver setting.
+
 ## What’s new in 1.1.0
 
 Console FrameGen now runs on **Veyra 2.2.5**. Its updated frame pacing changes how generated frames are timed for fixed-refresh and variable-refresh displays. [Veyra 2.2.5 release notes](https://github.com/Likely7/Veyra-NRVideo/releases/tag/v2.2.5)
