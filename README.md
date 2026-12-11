@@ -5,14 +5,14 @@
   </picture>
 </p>
 
-# Console FrameGen 1.0.0
+# Console FrameGen 1.1.0
 
 **Play 30 FPS games from the console of your choice at 60, 90 or 120 FPS on your Windows PC.**
 
 <p align="center">
-  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.0.0/Console-FrameGen-1.0.0-Win64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/download-dark.svg" /><img src="docs/media/links/download.svg" alt="Download Console FrameGen 1.0.0 for Windows x64" width="224" align="middle"></picture></a>
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/download/v1.1.0/Console-FrameGen-1.1.0-Win64.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/download-dark.svg" /><img src="docs/media/links/download.svg" alt="Download Console FrameGen 1.1.0 for Windows x64" width="224" align="middle"></picture></a>
   <a href="#settings-guide"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/guide-dark.png" /><img src="docs/media/links/guide-light.png" alt="Setup guide" width="142" align="middle"></picture></a>
-  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/release-dark.png" /><img src="docs/media/links/release-light.png" alt="Release notes" width="142" align="middle"></picture></a>
+  <a href="https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.1.0"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/release-dark.png" /><img src="docs/media/links/release-light.png" alt="Release notes" width="142" align="middle"></picture></a>
   <br>
   <a href="#user-content-setup-capture-card"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/capture-dark.png" /><img src="docs/media/links/capture-light.png" alt="Capture card setup" width="94" align="middle"></picture></a>
   <a href="#user-content-setup-ps5-remote-play"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/links/ps5-dark.png" /><img src="docs/media/links/ps5-light.png" alt="PS5 Remote Play" width="94" align="middle"></picture></a>
@@ -24,7 +24,7 @@
 </p>
 
 > [!IMPORTANT]
-> **Version 1.0.0 is the recommended Windows download.** For phone control, use [version 1.0.1](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.1).
+> **Version 1.1.0 is the current Windows download.** It includes the phone remote introduced in [version 1.0.1](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.1). [Version 1.0.0](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0) remains the recommended baseline.
 >
 > As of December 11, 2026, Veyra **2.2.4** is my pick after testing several versions. It runs very smoothly on my RTX 4090 Laptop GPU, especially with **Prefer maximum performance** enabled for Console FrameGen in the NVIDIA driver. Veyra **2.2.5** still shows unstable frame pacing and more visible stutter on this laptop. I continue to use **2.2.4** for Console FrameGen. On AMD, check the performance options available for CFG in your [Adrenalin application profile](https://www.amd.com/en/resources/support-articles/faqs/DH3-012.html).
 
@@ -125,8 +125,8 @@ Turning off **Control from phone** disconnects the phone. The remote starts swit
 ## Install on Windows
 
 1. Download the Windows x64 ZIP and extract the entire archive. Windows 10 or 11 and an internet connection are required for the initial runtime download.
-2. Close Console FrameGen, then double-click `Install-Console-FrameGen.cmd`. The installer downloads the official Veyra **2.2.4** runtime for your GPU, verifies its SHA-256 checksum and installs the app for your Windows user. [Official runtime packages](https://github.com/Likely7/Veyra-NRVideo/releases/tag/v2.2.4)
-3. Open **Console FrameGen 1.0.0** from the desktop or Start menu and choose your input. For HDMI capture, connect your console to a capture card. For Nintendo Switch or Switch 2, use the dock’s HDMI output. For network play, use **Xbox streaming** on Xbox or **PS5 Remote Play** on PS5 or PS5 Pro. Open **Pro mode → Frame Gen** to choose a method and output target.
+2. Close Console FrameGen, then double-click `Console-FrameGen-1.1.0.cmd`. The installer can reuse your existing 1.0.1 runtime. For a fresh installation, it downloads the official Veyra **2.2.4** runtime for your GPU and verifies its SHA-256 checksum. [Official runtime packages](https://github.com/Likely7/Veyra-NRVideo/releases/tag/v2.2.4)
+3. Open **Console FrameGen 1.1.0** from the desktop and choose your input. For HDMI capture, connect your console to a capture card. For Nintendo Switch or Switch 2, use the dock’s HDMI output. For network play, use **Xbox streaming** on Xbox or **PS5 Remote Play** on PS5 or PS5 Pro. Open **Pro mode → Frame Gen** to choose a method and output target.
 
 ## Controller button mapping on PS5 and Xbox
 
@@ -169,7 +169,7 @@ I’m happy to add your setup tips to the guide and include community ReShade pr
 
 ## Source and credits
 
-Console FrameGen 1.0.0 uses the Veyra 2.2.4 Windows runtime. This repository hosts the Windows release and its documentation.
+Console FrameGen 1.1.0 uses the Veyra 2.2.4 Windows runtime. This repository hosts the Windows release and its documentation.
 
 Likely7 and the Veyra contributors developed the capture, processing and playback engine. DosukaSOL and the PushFPS contributors added console presets, quick setup and PushFlow integration. [Credits](CREDITS.md) · [License](LICENSE) · [Notices](NOTICE.md) · [Third-party software](THIRD_PARTY_NOTICES.md)
 
