@@ -26,7 +26,11 @@
 > [!IMPORTANT]
 > **Version 1.1.1 is the current Windows download.** It includes the phone remote introduced in [version 1.0.1](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.1). [Version 1.0.0](https://github.com/Sebii1998/Console-FrameGen/releases/tag/v1.0.0) remains the recommended baseline.
 >
-> As of December 30, 2026, **Veyra 2.2.4** is still the most stable version I’ve tested on my RTX 4090 Laptop GPU. It runs especially smoothly with **Prefer maximum performance** enabled for Console FrameGen in the NVIDIA driver. Veyra **2.2.5** still shows unstable frame pacing and more visible stutter on this laptop. On AMD, check the performance options available for CFG in your [Adrenalin application profile](https://www.amd.com/en/resources/support-articles/faqs/DH3-012.html).
+> As of December 30, 2026, **Veyra 2.2.4** is still the most stable version I’ve tested on my RTX 4090 Laptop GPU.
+>
+> I also tested **Veyra 2.2.5, 2.2.6 and 2.2.7**. I ran into frame pacing bugs in all three, especially on the **base PS5**. When the game’s frame rate dropped, I saw much more pronounced microstutter than with 2.2.4.
+>
+> On my setup, 2.2.4 runs especially smoothly with **Prefer maximum performance** enabled for Console FrameGen in the NVIDIA driver. On AMD, check the performance options available for CFG in your [Adrenalin application profile](https://www.amd.com/en/resources/support-articles/faqs/DH3-012.html).
 
 <a name="sebis-ps5-1440p-hdr-setup"></a>
 
